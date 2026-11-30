@@ -20,13 +20,13 @@ The workflow produces three versions:
 
 On Version 3, black labels state design facts. Red notes and circles mark errors and additions from the generator.
 
-<img width="1104" height="2274" alt="Version1_Wren" src="https://github.com/user-attachments/assets/891692eb-230e-4079-ad0e-97a0cb451502" />
+<img alt="Version1_Wren" src="https://github.com/user-attachments/assets/891692eb-230e-4079-ad0e-97a0cb451502" />
 
 Version 1: the original image with a few lines of notes
 
 The annotated result looks like this.
 
-<img width="1600" height="3495" alt="Version3_Wren" src="https://github.com/user-attachments/assets/31778fd0-af0c-4204-bcc2-049c2455d65b" />
+<img alt="Version3_Wren" src="https://github.com/user-attachments/assets/31778fd0-af0c-4204-bcc2-049c2455d65b" />
 
 Version 3: the checked and annotated sheet, with the innerwear panel covered
 
@@ -76,7 +76,7 @@ Head and shoes fully in frame, with space above and below. Plain light grey back
 
 **Known issue: stiff or broken-looking hands.** My first image had this. One clear sentence describing the arms, palms and fingers gave a much better result.
 
-<img width="1104" height="1824" alt="OC_original" src="https://github.com/user-attachments/assets/8c78ef31-d54d-4bc3-95a4-e7ff8b3bcd38" />
+<img alt="OC_original" src="https://github.com/user-attachments/assets/8c78ef31-d54d-4bc3-95a4-e7ff8b3bcd38" />
 
 The source image every later version is checked against
 
@@ -114,7 +114,7 @@ Procedure:
 
 The page states that it is powered by PixAI Reference Pro. At the time of writing, each generation showed 8,000 credits.
 
-<img width="1217" height="1590" alt="Generator_Page_English" src="https://github.com/user-attachments/assets/f43e2020-5858-4bc1-ac62-6c8d556d551b" />
+<img alt="Generator_Page_English" src="https://github.com/user-attachments/assets/f43e2020-5858-4bc1-ac62-6c8d556d551b" />
 
 The original image uploaded with English selected
 
@@ -122,13 +122,13 @@ Generate a second sheet before choosing. Two runs cost me 16,000 credits and too
 
 Expect additions. Both of my sheets invented belongings: a field kit and journal on one, a messenger bag and small accessories on the other. Both also drew an underwear panel that is not part of the design. I covered only that panel for safe-for-work presentation and changed nothing else on either sheet.
 
-<img width="800" height="1328" alt="Sheet_A_covered" src="https://github.com/user-attachments/assets/7663a65c-0623-4a6a-89a9-79eef98bfc78" />
+<img alt="Sheet_A_covered" src="https://github.com/user-attachments/assets/7663a65c-0623-4a6a-89a9-79eef98bfc78" />
 
 First sheet, with the innerwear panel covered
 
 The second result is below.
 
-<img width="800" height="1328" alt="Sheet_B_covered" src="https://github.com/user-attachments/assets/15c40c01-bcd6-49e0-9e84-ce9eb74713e6" />
+<img alt="Sheet_B_covered" src="https://github.com/user-attachments/assets/15c40c01-bcd6-49e0-9e84-ce9eb74713e6" />
 
 Second sheet, with the innerwear panel covered
 
@@ -147,7 +147,7 @@ Verify the Draft Against the Source
 
 Treat the generated sheet as unverified until it passes six checks. Open it beside the source image. The questions and my results are summarized here.
 
-<img width="1601" height="881" alt="Table_Checks" src="https://github.com/user-attachments/assets/f1d801aa-5a1e-4c2c-9e2b-4a4eaa8969ed" />
+<img alt="Table_Checks" src="https://github.com/user-attachments/assets/f1d801aa-5a1e-4c2c-9e2b-4a4eaa8969ed" />
 
 Six checks to run on an automatic sheet, with what I found on Wren's
 
@@ -155,7 +155,7 @@ Run the checks on every close-up, not only the main figure. Both of the clearest
 
 ### Error 1: Extra Jacket Pocket
 
-<img width="1460" height="820" alt="Error1_Pocket" src="https://github.com/user-attachments/assets/4f8a2e08-c837-42bd-a615-3b18423286a1" />
+<img alt="Error1_Pocket" src="https://github.com/user-attachments/assets/4f8a2e08-c837-42bd-a615-3b18423286a1" />
 
 Jacket pockets: the original compared with the sheet close-up
 
@@ -163,7 +163,7 @@ Jacket pockets: the original compared with the sheet close-up
 
 ### Error 2: Added Bandage Buckle
 
-<img width="1460" height="820" alt="Error2_Buckle" src="https://github.com/user-attachments/assets/c11b8e44-3b1b-407a-9ca8-40f3ac6c21f0" />
+<img alt="Error2_Buckle" src="https://github.com/user-attachments/assets/c11b8e44-3b1b-407a-9ca8-40f3ac6c21f0" />
 
 Bandage: the original compared with the sheet close-up
 
@@ -202,13 +202,13 @@ The goal is a sheet you can hand over with confidence. Canva has a free plan tha
 
 Convention: one color for design facts, another for corrections, with the key printed on the sheet. Without it, a correction can read as part of the outfit.
 
-<img width="1600" height="3495" alt="Version3_Wren" src="https://github.com/user-attachments/assets/d1937ae0-0728-44b9-9995-4a7241edbfbf" />
+<img alt="Version3_Wren" src="https://github.com/user-attachments/assets/d1937ae0-0728-44b9-9995-4a7241edbfbf" />
 
 Version 3: black labels describe the design, red notes mark errors and additions
 
 Hex codes remove ambiguity. "Teal" covers many shades, while #2E686D names one.
 
-<img width="1600" height="434" alt="Palette_Closeup" src="https://github.com/user-attachments/assets/89204cce-7a5b-46de-86b7-d4b97f732ad1" />
+<img alt="Palette_Closeup" src="https://github.com/user-attachments/assets/89204cce-7a5b-46de-86b7-d4b97f732ad1" />
 
 Wren's color palette, with codes taken from the original image
 
@@ -219,7 +219,7 @@ Choosing Which Version to Send
 
 Pick by what the recipient has to do. The comparison covers contents, my time, gaps and the right occasion.
 
-<img width="1601" height="837" alt="Table_Versions" src="https://github.com/user-attachments/assets/971cff57-8d87-46ae-84be-31413ba24526" />
+<img alt="Table_Versions" src="https://github.com/user-attachments/assets/971cff57-8d87-46ae-84be-31413ba24526" />
 
 The three versions compared, and when to send each one
 
@@ -258,7 +258,7 @@ Views included: front / side / back (mark any AI-generated or unconfirmed views)
 
 For a visual layout, use the blank version of mine below. Add or remove boxes to fit your design. Expression boxes are optional.
 
-<img width="1600" height="3495" alt="Blank_Template_Layout" src="https://github.com/user-attachments/assets/12913eb6-8aa6-4b40-8d72-ccf50aecfa47" />
+<img alt="Blank_Template_Layout" src="https://github.com/user-attachments/assets/12913eb6-8aa6-4b40-8d72-ccf50aecfa47" />
 
 The annotated sheet layout with the character and her details removed
 
