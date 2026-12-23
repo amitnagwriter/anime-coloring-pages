@@ -1,5 +1,6 @@
 ---
 description: A full test log of turning one OC into four chibi stickers and two animated emotes with PixAI, including what failed and how I fixed it.
+permalink: /oc-chibi-sticker-pack-animated-emotes/
 ---
 
 # Chibi Sticker Pack and Animated Emotes from One OC: Test Log, Failures and Fixes
